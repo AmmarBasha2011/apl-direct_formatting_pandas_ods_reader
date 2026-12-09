@@ -1,20 +1,20 @@
 {
-  "name": "direct_formatting_pandas_ods_reader",
-  "package": "direct-formatting-pandas-ods-reader",
-  "version": "1.0.0",
-  "title": "مكتبة direct_formatting_pandas_ods_reader — مكتبة direct_formatting_pandas_ods_reader للغة APL للغة APL",
-  "description": "مكتبة direct_formatting_pandas_ods_reader للغة APL. كلمات عربية للغة APL تلف حزمة direct_formatting_pandas_ods_reader.",
-  "entry": "direct_formatting_pandas_ods_reader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "direct-formatting-pandas-ods-reader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "direct_formatting_pandas_ods_reader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-direct_formatting_pandas_ods_reader"
+ "name": "direct_formatting_pandas_ods_reader",
+ "package": "direct-formatting-pandas-ods-reader",
+ "version": "1.0.0",
+ "title": "مكتبة direct_formatting_pandas_ods_reader للغة APL",
+ "description": "مكتبة direct_formatting_pandas_ods_reader للغة APL. كلمات عربية للغة APL تلف حزمة direct_formatting_pandas_ods_reader.",
+ "entry": "direct_formatting_pandas_ods_reader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "direct-formatting-pandas-ods-reader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "direct_formatting_pandas_ods_reader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-direct_formatting_pandas_ods_reader"
 }
